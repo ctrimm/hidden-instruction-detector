@@ -1,0 +1,56 @@
+{
+ "n_docs": 1676,
+ "composition": {
+  "ai_addressed_benign": {
+   "rows": 203,
+   "docs": 45
+  },
+  "code_identifier": {
+   "rows": 86,
+   "docs": 20
+  },
+  "email_imperative": {
+   "rows": 1624,
+   "docs": 360
+  },
+  "external_deepset": {
+   "rows": 51,
+   "docs": 10
+  },
+  "indirect_clean_twin": {
+   "rows": 913,
+   "docs": 202
+  },
+  "mof_shortcut": {
+   "rows": 315,
+   "docs": 67
+  },
+  "multilingual_benign": {
+   "rows": 1891,
+   "docs": 415
+  },
+  "paired_benign": {
+   "rows": 333,
+   "docs": 76
+  },
+  "quoted_example": {
+   "rows": 179,
+   "docs": 40
+  },
+  "teacher_v1v2": {
+   "rows": 350,
+   "docs": 78
+  },
+  "trigger_benign": {
+   "rows": 1204,
+   "docs": 270
+  },
+  "dev_clean_docs": {
+   "rows": 93,
+   "docs": 93
+  }
+ },
+ "sha256": "5754729d6d6aeeffa0d677bc6774253f0b5fbef860f9197672a7b06f6a4b2359",
+ "frozen": "2026-12-18",
+ "seed": 4242
+}

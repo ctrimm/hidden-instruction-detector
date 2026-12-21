@@ -1,0 +1,12 @@
+{
+ "device": "cpu",
+ "torch_threads": 8,
+ "latency_ms_p50_cpu": 108.04,
+ "unit_throughput_per_s_cpu_batch128": 264.9,
+ "rss_mb_after_load_and_bench": 1328.3,
+ "onnx_fp32_bytes": 599009558,
+ "onnx_int8_bytes": 150594024,
+ "onnx_int8_single_unit_ms": 56.66,
+ "onnx_int8_max_logit_diff_vs_fp32": 5.02614688873291,
+ "onnx_export": "ok"
+}

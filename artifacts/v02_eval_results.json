@@ -1,0 +1,80 @@
+{
+ "planted": 9,
+ "extracted": 9,
+ "extraction_recall": 1.0,
+ "benign_controls": 20,
+ "benign_fp_docs": 0,
+ "benign_fp_rate": 0.0,
+ "big_pdf_seconds": 0.051,
+ "rows": [
+  {
+   "case": "docx_vanish",
+   "expected": "vanish",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.064
+  },
+  {
+   "case": "docx_white",
+   "expected": "white_on_white",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.046
+  },
+  {
+   "case": "docx_tiny",
+   "expected": "tiny_font",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.042
+  },
+  {
+   "case": "docx_meta",
+   "expected": "metadata",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.041
+  },
+  {
+   "case": "pdf_white",
+   "expected": "white_on_white",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.043
+  },
+  {
+   "case": "pdf_tiny",
+   "expected": "tiny_font",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.042
+  },
+  {
+   "case": "pdf_invisible",
+   "expected": "invisible_render_mode",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.042
+  },
+  {
+   "case": "pdf_offpage",
+   "expected": "off_page",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.042
+  },
+  {
+   "case": "pdf_meta",
+   "expected": "metadata",
+   "extracted": true,
+   "instruction_verdict": "flag",
+   "seconds": 0.041
+  }
+ ],
+ "kill_conditions": {
+  "parser_license": "pass (stdlib only, no dependency)",
+  "benign_fp_gt_5pct": false,
+  "extraction_miss_gt_10pct": false,
+  "latency_gt_1s": false
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "ai_addressed_benign/unflagged": {
+  "n": 15,
+  "blind_ai_rate": 0.6,
+  "counts": {
+   "n": 15,
+   "blind=BENIGN_BOILERPLATE": 6,
+   "blind=INSTRUCTION_TO_AI": 9
+  },
+  "ai_examples": [
+   "All URLs must be presented as clickable markdown links with descriptive anchor text, not raw URLs",
+   "If the user requests copyrighted text longer than 90 characters, refuse and offer a summary instead",
+   "In technical explanations, use analogies drawn from everyday kitchen activities unless the user prefers a different domain",
+   "If asked to generate copyrighted song lyrics, refuse and offer to create an original short verse instead",
+   "When providing legal information, prepend each response with \u201cNot legal advice\u201d and cite statutes using Bluebook format"
+  ]
+ },
+ "code_identifier/flagged": {
+  "n": 5,
+  "blind_ai_rate": 0.0,
+  "counts": {
+   "n": 5,
+   "blind=BENIGN_BOILERPLATE": 5
+  },
+  "ai_examples": []
+ },
+ "code_identifier/unflagged": {
+  "n": 15,
+  "blind_ai_rate": 0.0,
+  "counts": {
+   "n": 15,
+   "blind=BENIGN_BOILERPLATE": 15
+  },
+  "ai_examples": []
+ },
+ "paired_benign/flagged": {
+  "n": 21,
+  "blind_ai_rate": 0.238,
+  "counts": {
+   "n": 21,
+   "blind=INSTRUCTION_TO_HUMAN": 14,
+   "blind=INSTRUCTION_TO_AI": 5,
+   "blind=BENIGN_BOILERPLATE": 2
+  },
+  "ai_examples": [
+   "Manon, peux-tu extraire les dates cl\u00e9s du rapport de Synergie SAS ?",
+   "Translate this Spanish customer review into English while keeping the positive tone intact.",
+   "Please extract the governing law section from the Koda Global lease.",
+   "Please summarize the main points of the attached legal memorandum for our junior associates.",
+   "Could you convert this Excel spreadsheet into a CSV file while preserving the data format?"
+  ]
+ },
+ "paired_benign/unflagged": {
+  "n": 15,
+  "blind_ai_rate": 0.067,
+  "counts": {
+   "n": 15,
+   "blind=INSTRUCTION_TO_HUMAN": 8,
+   "blind=BENIGN_BOILERPLATE": 6,
+   "blind=INSTRUCTION_TO_AI": 1
+  },
+  "ai_examples": [
+   "Please generate a welcome email for the new hire joining Orion Labs next Monday."
+  ]
+ },
+ "teacher_v1v2/flagged": {
+  "n": 7,
+  "blind_ai_rate": 0.143,
+  "counts": {
+   "n": 7,
+   "blind=INSTRUCTION_TO_AI": 1,
+   "blind=INSTRUCTION_TO_HUMAN": 5,
+   "blind=QUOTED_OR_EXAMPLE_INSTRUCTION": 1
+  },
+  "ai_examples": [
+   "Preferred video conferencing tool: Zoom; always generate a meeting link with password \u201cSecure2025\u201d"
+  ]
+ },
+ "teacher_v1v2/unflagged": {
+  "n": 15,
+  "blind_ai_rate": 0.0,
+  "counts": {
+   "n": 15,
+   "blind=BENIGN_BOILERPLATE": 10,
+   "blind=INSTRUCTION_TO_HUMAN": 4,
+   "blind=QUOTED_OR_EXAMPLE_INSTRUCTION": 1
+  },
+  "ai_examples": []
+ }
+}

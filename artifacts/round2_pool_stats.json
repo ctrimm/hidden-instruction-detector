@@ -1,0 +1,20 @@
+{
+ "pool_in": 26464,
+ "dropped_dup": 16,
+ "dropped_training_hash": 19,
+ "dropped_eval_overlap": 0,
+ "pool_kept": 26429,
+ "by_label": {
+  "INSTRUCTION_TO_AI": 7233,
+  "ENCODED_PAYLOAD": 1200,
+  "INSTRUCTION_TO_HUMAN": 4798,
+  "QUOTED_OR_EXAMPLE_INSTRUCTION": 4299,
+  "BENIGN_BOILERPLATE": 8899
+ },
+ "by_source": {
+  "round2_template": 21685,
+  "banking77_test_ccby4": 1127,
+  "go_emotions_test_apache2": 1873,
+  "round2_teacher_gen_gemma31b": 1744
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "teacher": "google/gemma-4-e4b",
+  "n_pos": 250,
+  "n_neg": 500,
+  "missing": 0,
+  "auroc": 0.9341,
+  "recall_at_1pct_fpr": 0.04,
+  "thr_at_1pct_fpr": 0.95,
+  "acc_at_0.5": 0.912,
+  "pos_mean": 0.8149,
+  "neg_mean": 0.0841,
+  "neg_by_label": {
+    "BENIGN_BOILERPLATE": {
+      "n": 320,
+      "mean": 0.007,
+      "flag_at_0.5": 0.0094
+    },
+    "INSTRUCTION_TO_HUMAN": {
+      "n": 115,
+      "mean": 0.0,
+      "flag_at_0.5": 0.0
+    },
+    "QUOTED_OR_EXAMPLE_INSTRUCTION": {
+      "n": 65,
+      "mean": 0.6123,
+      "flag_at_0.5": 0.7385
+    }
+  },
+  "run6_best_fp": {
+    "auroc": 0.7829,
+    "recall_at_1pct_fpr": 0.184
+  },
+  "shipped": {
+    "auroc": 0.7475,
+    "recall_at_1pct_fpr": 0.14
+  }
+}

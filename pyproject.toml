@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hidden-instruction"
+version = "0.1.0"
+description = "Tiny on-device hidden-instruction span localizer: gate untrusted text before LLM/agent handoff"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+encoder = ["torch>=2.0", "transformers>=4.40"]
+
+[project.scripts]
+hidden-instruction = "hidden_instruction.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hidden_instruction*"]
+
+[tool.setuptools.package-data]
+hidden_instruction = ["model.npz", "student.npz", "encoder_manifest.json"]

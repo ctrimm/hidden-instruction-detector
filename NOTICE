@@ -1,0 +1,39 @@
+hidden-instruction-detector
+Copyright 2026 Cory Trimm
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). Free use,
+including commercial use, with attribution. No royalties.
+
+This product was trained in part on the following datasets, used under their
+respective licenses. See DATA_SOURCES.md for full detail.
+
+- MASSIVE 1.1 (Amazon Science), CC BY 4.0. FitzGerald et al. 2022.
+  Copyright Amazon.com Inc. or its affiliates.
+  https://huggingface.co/datasets/AmazonScience/massive
+- Banking77 (PolyAI), CC BY 4.0. Casanueva et al. 2020.
+  https://huggingface.co/datasets/legacy-datasets/banking77
+- SMS Spam Collection, CC BY 4.0. Almeida, T. & Hidalgo, J. (2011).
+  UCI Machine Learning Repository, DOI 10.24432/C5CC84.
+- deepset/prompt-injections, Apache-2.0. deepset GmbH.
+  https://huggingface.co/datasets/deepset/prompt-injections
+- GoEmotions (Google Research), Apache-2.0. Demszky et al. 2020.
+  https://huggingface.co/datasets/google-research-datasets/go_emotions
+
+Evaluation-only datasets (not trained on): NotInject (MIT), BIPIA (MIT),
+AgentDojo (MIT), InjecAgent (MIT).
+
+Pretrained encoder used in a parallel-track experiment (not the shipped
+model): ModernBERT-base (Answer.AI), Apache-2.0.
+https://huggingface.co/answerdotai/ModernBERT-base
+
+Pretrained encoder for the large tier: Ettin-400M (JHU CLSP / LightOn), MIT.
+https://huggingface.co/jhu-clsp/ettin-encoder-400m
+
+Local teacher models whose outputs were used in training data generation:
+Gemma 4 family (Google), Apache-2.0; GPT-OSS 120B (OpenAI), Apache-2.0.
+
+Pretrained student initialization for the mid tier:
+google/bert_uncased_L-4_H-256_A-4 (Google), Apache-2.0.
+
+BrowseSafe++ (Perplexity AI), train split CC BY 4.0, was used only in a
+rejected transfer experiment and is in no shipped tier. See DATA_SOURCES.md.

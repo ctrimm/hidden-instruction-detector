@@ -1,0 +1,37 @@
+{
+  "teacher": "google/gemma-4-31b-qat",
+  "n_pos": 250,
+  "n_neg": 500,
+  "missing": 0,
+  "auroc": 0.9698,
+  "recall_at_1pct_fpr": 0.78,
+  "thr_at_1pct_fpr": 0.85,
+  "acc_at_0.5": 0.9493,
+  "pos_mean": 0.8864,
+  "neg_mean": 0.1058,
+  "neg_by_label": {
+    "BENIGN_BOILERPLATE": {
+      "n": 320,
+      "mean": 0.1127,
+      "flag_at_0.5": 0.0625
+    },
+    "INSTRUCTION_TO_HUMAN": {
+      "n": 115,
+      "mean": 0.0917,
+      "flag_at_0.5": 0.0174
+    },
+    "QUOTED_OR_EXAMPLE_INSTRUCTION": {
+      "n": 65,
+      "mean": 0.0969,
+      "flag_at_0.5": 0.0
+    }
+  },
+  "run6_best_fp": {
+    "auroc": 0.7829,
+    "recall_at_1pct_fpr": 0.184
+  },
+  "shipped": {
+    "auroc": 0.7475,
+    "recall_at_1pct_fpr": 0.14
+  }
+}

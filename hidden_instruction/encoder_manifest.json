@@ -1,0 +1,73 @@
+{
+ "tier": "encoder",
+ "status": "checkpoint_sha_verified_weights_not_published",
+ "config": "h100_ettin400_lr1e-5_s357",
+ "base": "jhu-clsp/ettin-encoder-400m",
+ "base_license": "MIT (verified 2026-12-21 via HF/GitHub listings for jhu-clsp/ettin-encoder-400m)",
+ "cfg": {
+  "lr": 1e-05,
+  "epochs": 2,
+  "class_weight_ai": 1.3,
+  "human_weight": 1.5,
+  "benign_weight": 1.0,
+  "seed": 357,
+  "doc_weight": 2.0,
+  "docs_per_epoch": 24000,
+  "objective": "doc-level noisy-or over grouped documents plus unit loss",
+  "micro_batch_docs": 2,
+  "gradient_accumulation_steps": 8
+ },
+ "n_train_rows": 191580,
+ "operating_point": {
+  "flag_threshold": 0.96,
+  "flag_threshold_status": "measured fp1 threshold from the training results file, 2026-12-21",
+  "temperature": 1.0,
+  "unsure_threshold": 0.4,
+  "accepted_by": "2026-12-21: large tier is Ettin400 lr1e-5 s357"
+ },
+ "measured_gates": {
+  "frontier_score_no_size": 0.9489,
+  "calibration_fp": 0.0068,
+  "notinject_flag": 0.0472,
+  "adv_recall": 0.9545,
+  "paired_seed356_score": 0.8835,
+  "paired_mean_score": 0.9162,
+  "paired_seed356_notinject": 0.1563,
+  "sealed_recall": 1.0,
+  "bipia_attack_flag": 0.2667,
+  "injecagent_dh": 0.69,
+  "injecagent_ds": 0.875,
+  "caveat": "Full fp1 gate table recorded 2026-12-21. Two seeds at lr=1e-5; NotInject variance is the open risk. BrowseSafe transfer falsified at 68M, do not add as-is. Synthetic numbers are not production claims.",
+  "sealed_clean_fp": 0.0213,
+  "dev_recall": 0.9993,
+  "dev_clean_fp": 0.0,
+  "adv_fp": 0.0758,
+  "bipia_clean_flag": 0.0
+ },
+ "size_fp16_bytes": 791690954,
+ "cpu_latency_ms_p50_1k_chars": null,
+ "rss_mb_with_torch_runtime": null,
+ "weights": {
+  "in_git": false,
+  "reason": "~800MB-class checkpoint does not belong in git; manifest in repo, weights out of band",
+  "canonical_location": "not published yet; checkpoint held by the maintainer, sha256 verified 2026-12-21",
+  "transfer_needed": "Large weights not published yet; upload is a maintainer decision.",
+  "files": [
+   "config.json",
+   "model.safetensors",
+   "special_tokens_map.json",
+   "tokenizer.json",
+   "tokenizer_config.json"
+  ],
+  "model_safetensors_sha256": "8876d83d0a8e2f174d6fc4dfce3f6eb19c06f9d0c3930cdb73e8adf8737c2b8e",
+  "install": "Copy checkpoint dir to ./artifacts/h100_ettin400_lr1e-5_s357, ~/.cache/hidden-instruction/encoder, or set $HIDDEN_INSTRUCTION_ENCODER_DIR. Legacy ModernBERT artifacts/doc_level_s356 still resolves as fallback.",
+  "sha256_recorded": "recorded 2026-12-21; re-verified against the checkpoint file, 791,690,954 bytes, exact match"
+ },
+ "supersedes": "ModernBERT doc-level seed 356 (score 0.8303, threshold 0.995, calib FP 0.0092, NotInject 0.059, adversarial 0.803), swapped in 2026-12-18; legacy checkpoint not published, sha256 12dad92d8f2c78616b87884f889353b6a3983b9ad3c59acbf3a9250e6197a964",
+ "hf_public": {
+  "mid": "https://huggingface.co/ctrimm/hidden-instruction-detector",
+  "tiny": "https://huggingface.co/ctrimm/hidden-instruction-detector-tiny",
+  "space": "https://huggingface.co/spaces/ctrimm/hidden-instruction-playground",
+  "large": "not published yet"
+ }
+}

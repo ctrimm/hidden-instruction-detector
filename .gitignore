@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.safetensors
+artifacts/bench/
+artifacts/modernbert_*/
+artifacts/doc_level_*/
+artifacts/ettin400_s357/
+playground/tiny-emb.bin
+playground/tiny-weights.json

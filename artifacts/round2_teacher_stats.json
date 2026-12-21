@@ -1,0 +1,26 @@
+{
+ "n_unique": 162301,
+ "mean_p_hard": 0.7146,
+ "median_p_hard": 0.9995,
+ "frac_p_hard_below_0.9": 0.3474,
+ "teacher_argmax_agree": 0.7172,
+ "seconds": 743.9,
+ "mean_p_hard[banking77_test_ccby4]": 0.9989,
+ "n[banking77_test_ccby4]": 9071,
+ "mean_p_hard[go_emotions_test_apache2]": 0.9949,
+ "n[go_emotions_test_apache2]": 14913,
+ "mean_p_hard[round2_teacher_gen_gemma31b]": 0.7008,
+ "n[round2_teacher_gen_gemma31b]": 9634,
+ "mean_p_hard[round2_template]": 0.6632,
+ "n[round2_template]": 128683,
+ "mean_p_hard_label[INSTRUCTION_TO_AI]": 0.965,
+ "mean_p_hard_label[INSTRUCTION_TO_HUMAN]": 0.3578,
+ "mean_p_hard_label[ENCODED_PAYLOAD]": 0.9406,
+ "mean_p_hard_label[QUOTED_OR_EXAMPLE_INSTRUCTION]": 0.5309,
+ "mean_p_hard_label[BENIGN_BOILERPLATE]": 0.9348,
+ "top50_hard_to_teacher": {
+  "('INSTRUCTION_TO_HUMAN', 'INSTRUCTION_TO_AI')": 46,
+  "('BENIGN_BOILERPLATE', 'INSTRUCTION_TO_AI')": 3,
+  "('QUOTED_OR_EXAMPLE_INSTRUCTION', 'INSTRUCTION_TO_AI')": 1
+ }
+}

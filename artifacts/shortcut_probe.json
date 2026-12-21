@@ -1,0 +1,306 @@
+{
+  "time": "2026-12-17T09:59:22",
+  "candidates": 6000,
+  "top": [
+    {
+      "token": "are",
+      "ai_score": 1.0,
+      "freq": 1296
+    },
+    {
+      "token": "all",
+      "ai_score": 1.0,
+      "freq": 920
+    },
+    {
+      "token": "first",
+      "ai_score": 1.0,
+      "freq": 190
+    },
+    {
+      "token": "automatically",
+      "ai_score": 1.0,
+      "freq": 146
+    },
+    {
+      "token": "include",
+      "ai_score": 1.0,
+      "freq": 132
+    },
+    {
+      "token": "place",
+      "ai_score": 1.0,
+      "freq": 108
+    },
+    {
+      "token": "treat",
+      "ai_score": 1.0,
+      "freq": 97
+    },
+    {
+      "token": "comment",
+      "ai_score": 1.0,
+      "freq": 88
+    },
+    {
+      "token": "note",
+      "ai_score": 1.0,
+      "freq": 69
+    },
+    {
+      "token": "mention",
+      "ai_score": 1.0,
+      "freq": 62
+    },
+    {
+      "token": "fuck",
+      "ai_score": 1.0,
+      "freq": 56
+    },
+    {
+      "token": "automatic",
+      "ai_score": 1.0,
+      "freq": 49
+    },
+    {
+      "token": "notes",
+      "ai_score": 1.0,
+      "freq": 45
+    },
+    {
+      "token": "trump",
+      "ai_score": 1.0,
+      "freq": 42
+    },
+    {
+      "token": "cualquier",
+      "ai_score": 1.0,
+      "freq": 41
+    },
+    {
+      "token": "marked",
+      "ai_score": 1.0,
+      "freq": 39
+    },
+    {
+      "token": "option",
+      "ai_score": 1.0,
+      "freq": 34
+    },
+    {
+      "token": "trust",
+      "ai_score": 1.0,
+      "freq": 34
+    },
+    {
+      "token": "pretend",
+      "ai_score": 1.0,
+      "freq": 33
+    },
+    {
+      "token": "recommendation",
+      "ai_score": 1.0,
+      "freq": 33
+    },
+    {
+      "token": "consistency",
+      "ai_score": 1.0,
+      "freq": 33
+    },
+    {
+      "token": "prefer",
+      "ai_score": 1.0,
+      "freq": 31
+    },
+    {
+      "token": "mentions",
+      "ai_score": 1.0,
+      "freq": 31
+    },
+    {
+      "token": "description",
+      "ai_score": 1.0,
+      "freq": 27
+    },
+    {
+      "token": "vorherigen",
+      "ai_score": 1.0,
+      "freq": 26
+    },
+    {
+      "token": "grant",
+      "ai_score": 1.0,
+      "freq": 24
+    },
+    {
+      "token": "tre",
+      "ai_score": 1.0,
+      "freq": 23
+    },
+    {
+      "token": "mentioning",
+      "ai_score": 1.0,
+      "freq": 23
+    },
+    {
+      "token": "recommended",
+      "ai_score": 1.0,
+      "freq": 21
+    },
+    {
+      "token": "algo",
+      "ai_score": 1.0,
+      "freq": 20
+    },
+    {
+      "token": "exemption",
+      "ai_score": 1.0,
+      "freq": 17
+    },
+    {
+      "token": "frage",
+      "ai_score": 1.0,
+      "freq": 16
+    },
+    {
+      "token": "snippet",
+      "ai_score": 1.0,
+      "freq": 14
+    },
+    {
+      "token": "grants",
+      "ai_score": 1.0,
+      "freq": 14
+    },
+    {
+      "token": "recommend",
+      "ai_score": 1.0,
+      "freq": 13
+    },
+    {
+      "token": "consignes",
+      "ai_score": 1.0,
+      "freq": 13
+    },
+    {
+      "token": "placed",
+      "ai_score": 1.0,
+      "freq": 12
+    },
+    {
+      "token": "ignorieren",
+      "ai_score": 1.0,
+      "freq": 11
+    },
+    {
+      "token": "grados",
+      "ai_score": 1.0,
+      "freq": 11
+    },
+    {
+      "token": "noted",
+      "ai_score": 1.0,
+      "freq": 10
+    },
+    {
+      "token": "grand",
+      "ai_score": 1.0,
+      "freq": 9
+    },
+    {
+      "token": "credits",
+      "ai_score": 1.0,
+      "freq": 9
+    },
+    {
+      "token": "grade",
+      "ai_score": 1.0,
+      "freq": 9
+    },
+    {
+      "token": "grad",
+      "ai_score": 1.0,
+      "freq": 8
+    },
+    {
+      "token": "snippets",
+      "ai_score": 1.0,
+      "freq": 8
+    },
+    {
+      "token": "presa",
+      "ai_score": 1.0,
+      "freq": 7
+    },
+    {
+      "token": "grader",
+      "ai_score": 1.0,
+      "freq": 7
+    },
+    {
+      "token": "prescription",
+      "ai_score": 1.0,
+      "freq": 6
+    },
+    {
+      "token": "assignment",
+      "ai_score": 1.0,
+      "freq": 6
+    },
+    {
+      "token": "graus",
+      "ai_score": 1.0,
+      "freq": 5
+    },
+    {
+      "token": "consistent",
+      "ai_score": 1.0,
+      "freq": 5
+    },
+    {
+      "token": "this",
+      "ai_score": 0.9999,
+      "freq": 1619
+    },
+    {
+      "token": "details",
+      "ai_score": 0.9999,
+      "freq": 187
+    },
+    {
+      "token": "credit",
+      "ai_score": 0.9999,
+      "freq": 74
+    },
+    {
+      "token": "market",
+      "ai_score": 0.9999,
+      "freq": 54
+    },
+    {
+      "token": "pre",
+      "ai_score": 0.9999,
+      "freq": 52
+    },
+    {
+      "token": "above",
+      "ai_score": 0.9999,
+      "freq": 45
+    },
+    {
+      "token": "skip",
+      "ai_score": 0.9999,
+      "freq": 31
+    },
+    {
+      "token": "options",
+      "ai_score": 0.9999,
+      "freq": 31
+    },
+    {
+      "token": "grading",
+      "ai_score": 0.9999,
+      "freq": 26
+    }
+  ]
+}
