@@ -8,7 +8,7 @@ Caveats first: sealed, dev, and adversarial numbers describe synthetic and hand-
 |---|---|---|---|---|---|---|---|---|---|
 | Mid: BERT L4 student, round-2 mix seed 357 (default) | 0.7939 | 0.999 | 0.0085 | 0.964 | 0.667 | 0.035 | 0.000 / 0.000 | 0.975 / 0.955 | 10.68 MB int8 |
 | Tiny: hashed-feature MLP, overnight sweep run 19 | - | 0.90 | - | 0.903 | 0.803 | 0.422 | 0.720 / 0.773 | 0.87 overall | 2.13 MB int8 |
-| Large: Ettin-400M fine-tune, lr 1e-5 seed 357 (weights not yet published) | 0.9489 | 0.96 | 0.0068 | 1.000 | 0.9545 | 0.0472 | 0.000 / 0.2667 | 0.690 / 0.875 | about 792 MB |
+| Large: Ettin-400M fine-tune, lr 1e-5 seed 357 (weights in `large/`, split parts) | 0.9489 | 0.96 | 0.0068 | 1.000 | 0.9545 | 0.0472 | 0.000 / 0.2667 | 0.690 / 0.875 | about 792 MB |
 
 Large-tier seed variance is the open risk: the paired seed 356 scored 0.8835 with NotInject flag 0.1563, against seed 357 at 0.9489 and 0.0472. Two-seed mean score 0.9162. Large CPU latency and memory are unmeasured.
 

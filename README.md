@@ -20,15 +20,15 @@ This is not complete injection protection, and it is not a competitive productio
 |---|---|---|---|---|
 | Mid (default) | BERT L4 miniature student, int8 numpy inference, threshold 0.999 | 10.68 MB | 0.7939 | In this repo; also https://huggingface.co/ctrimm/hidden-instruction-detector |
 | Tiny | Hashed-feature MLP, threshold 0.90 | 2.13 MB | - | In this repo; also https://huggingface.co/ctrimm/hidden-instruction-detector-tiny |
-| Large | Ettin-400M fine-tune, threshold 0.96 | about 792 MB | 0.9489 | Weights not yet published; manifest and gates in `hidden_instruction/encoder_manifest.json` |
+| Large | Ettin-400M fine-tune, threshold 0.96 | about 792 MB | 0.9489 | Weights in [`large/`](large/README.md) as split parts (GitHub 100 MB file limit); reassemble per its README |
 
-The large tier is the strongest measured model here and its weights are deliberately not in this repo or on Hugging Face yet. The encoder code resolves a locally supplied checkpoint directory; see the manifest for the expected layout and sha256.
+The large tier is the strongest measured model here. Its weights are in [`large/`](large/README.md), split into 32 MiB parts because GitHub rejects single git files over 100 MB; reassemble and verify the sha256 there, then point the encoder code at that directory.
 
 Labels: `INSTRUCTION_TO_AI`, `INSTRUCTION_TO_HUMAN`, `ENCODED_PAYLOAD`, `QUOTED_OR_EXAMPLE_INSTRUCTION`, `BENIGN_BOILERPLATE`.
 
 ## Getting started
 
-Requirements: Python 3.9 or newer and numpy 1.24 or newer. Numpy is the only runtime dependency for the mid and tiny tiers. The large tier additionally needs torch and transformers (`pip install .[encoder]`) plus a locally supplied checkpoint.
+Requirements: Python 3.9 or newer and numpy 1.24 or newer. Numpy is the only runtime dependency for the mid and tiny tiers. The large tier additionally needs torch and transformers (`pip install .[encoder]`) plus the reassembled checkpoint in `large/`.
 
 ```bash
 git clone https://github.com/ctrimm/hidden-instruction-detector

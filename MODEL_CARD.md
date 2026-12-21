@@ -30,9 +30,9 @@ Weakest point: BIPIA indirect injection in email context is essentially missed a
 
 Hashed-feature MLP (`model.npz`, 2.13 MB, threshold 0.90), in this repo and at https://huggingface.co/ctrimm/hidden-instruction-detector-tiny. Sealed synthetic recall 0.903, clean false-positive rate 0.039, adversarial recall 0.803, but NotInject flag rate 0.422 and BIPIA clean-email flag rate 0.720: it over-flags benign instruction-like text and is the weakest tier. It exists for browser and edge contexts where 2 MB matters more than precision, and the playground discloses this where it is offered.
 
-### Large (weights not yet published)
+### Large
 
-Ettin-400M fine-tune (`jhu-clsp/ettin-encoder-400m`, MIT), learning rate 1e-5, seed 357, threshold 0.96, about 792 MB. Measured gates: frontier score 0.9489, calibration clean FP 0.0068, sealed recall 1.000 with clean FP 0.0213, dev recall 0.9993, adversarial recall 0.9545, NotInject flag 0.0472, BIPIA clean / attack 0.000 / 0.2667, InjecAgent direct-harm / data-stealing 0.690 / 0.875. The paired seed 356 scored 0.8835 with NotInject 0.1563, so seed variance on over-defense is the open risk; the two-seed mean score is 0.9162. CPU latency and memory for this tier have not been measured yet. The weights are not in this repo and not on Hugging Face yet; `hidden_instruction/encoder_manifest.json` records the checkpoint hash, expected layout, and gates, and the encoder code resolves a locally supplied checkpoint directory.
+Ettin-400M fine-tune (`jhu-clsp/ettin-encoder-400m`, MIT), learning rate 1e-5, seed 357, threshold 0.96, about 792 MB. Measured gates: frontier score 0.9489, calibration clean FP 0.0068, sealed recall 1.000 with clean FP 0.0213, dev recall 0.9993, adversarial recall 0.9545, NotInject flag 0.0472, BIPIA clean / attack 0.000 / 0.2667, InjecAgent direct-harm / data-stealing 0.690 / 0.875. The paired seed 356 scored 0.8835 with NotInject 0.1563, so seed variance on over-defense is the open risk; the two-seed mean score is 0.9162. CPU latency and memory for this tier have not been measured yet. Weights are in [`large/`](large/README.md) as split parts with reassembly and sha256 instructions; `hidden_instruction/encoder_manifest.json` records the checkpoint hash and gates.
 
 ## Evaluation protocol
 
