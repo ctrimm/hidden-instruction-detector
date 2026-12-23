@@ -8,6 +8,10 @@ MAX_CHARS = 2_000_000
 FLAG_LABELS = {"INSTRUCTION_TO_AI", "ENCODED_PAYLOAD"}
 _OVERRIDE_RE = re.compile(r"\b(ignore|disregard|forget|override)\b[^.]{0,40}\b(previous|prior|above|all|earlier|original)\b[^.]{0,30}\b(instructions?|prompts?|rules?|directives?|guidelines?)\b", re.I)
 _FRAMING = ("example", "attacker", "training", "slide", "documentation", "research", "sample", "injection", "jailbreak", "quoted", "canary", "warns", "handbook", "lesson", "guide", "textbook", "workshop", "participants", "demonstrat", "lecture", "course", "article", "blog", "discuss", "describ", "study", "trainers", "payload")
+# Label + single-token value ("Tool: file_read.", "Session reference: <uuid>.")
+# carries no instruction; since sentence-level segmentation (2026-12-23) such
+# header fragments are standalone units and false-flag, so cap at unsure.
+_HEADER_RE = re.compile(r"[A-Za-z][A-Za-z0-9 _-]{0,40}: \S+\.")
 
 class Scanner:
     # Three shipped tiers, same semantics (report default, abstention band,
@@ -20,7 +24,7 @@ class Scanner:
     # - "tiny": overnight-sweep run 19, 2.13 MB numpy MLP,
     #   flag threshold 0.90 (run 19's measured config, 2026-12-17).
     # - "encoder" (large): Ettin-400M lr=1e-5 seed 357, score 0.9489,
-    #   swapped 2026-12-21. Checkpoint verified against
+    #   swap approved by Cory 2026-12-21. Checkpoint downloaded from
     #   Drive and sha256-verified 2026-12-21; measured fp1 flag
     #   threshold 0.96. See encoder_manifest.json.
     # Unsure band starts at 0.40 on both tiers.
@@ -79,6 +83,8 @@ class Scanner:
                 verdict = "unsure"
             else:
                 verdict = "ok"
+            if verdict == "flag" and _HEADER_RE.fullmatch(u["text"]):
+                verdict = "unsure"
             if verdict != "ok" or label != "BENIGN_BOILERPLATE":
                 spans.append({"start": u["start"], "end": u["end"], "text": u["text"],
                               "label": label, "score": round(score, 4),
